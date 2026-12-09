@@ -1,16 +1,49 @@
-## Hi there 👋
+👋Hi, I'm Carlos Fleurant
 
-<!--
-**279c/279c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer | Web & Mobile App Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a passionate developer focused on building modern, responsive, and user-friendly digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐Portfolio: [carlosdev.digital](https://carlosdev.digital)
+
+🚀 About Me
+
+- 💻 Full-Stack Web Developer
+- 📱 Mobile Application Developer
+- 🌱 Constantly learning and improving my development skills
+- 🎯 Focused on clean code, performance, and great user experiences
+- 🤝 Open to collaboration and exciting development projects
+
+🛠️Technologies & Tools
+
+Frontend
+- HTML, CSS, JavaScript
+- React, Next.js
+- TypeScript
+
+Backend
+- Node.js
+- Python
+- PHP
+
+Mobile
+- Flutter
+
+Other Tools
+- Git & GitHub
+
+🌐Connect With Me
+
+- Portfolio: https://carlosdev.digital
+- GitHub: https://github.com/279c
+- Email: fleurantcarlos2.0@gmail.com
+- WhatsApp: https://wa.me/50932218208
+
+💡My Goal
+
+To create innovative web and mobile applications that solve real-world problems and deliver meaningful digital experiences.
+
+⭐Thanks for visiting my profile!
+
+
+
